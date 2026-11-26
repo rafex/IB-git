@@ -47,6 +47,10 @@ Cada carpeta contiene:
 - `setup.sh` — prepara el entorno del ejercicio
 - Archivos de texto — el contenido con el que trabajarás
 
+## Demo adicional: IA e InsightBloom
+
+El portal estático de **¿IA tú sabes?** está en [`recursos/portal-ia-tu-sabes/`](recursos/portal-ia-tu-sabes/). Incluye `index.html` listo para copiar al workspace del IDE web de InsightBloom y una guía para adaptarlo con Codex, acompañarlo con tutoría y publicarlo como página temporal.
+
 ## Estructura del repositorio
 
 ```
